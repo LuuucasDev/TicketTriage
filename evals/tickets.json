@@ -1,0 +1,20 @@
+[
+  { "subject": "PIX não chegou", "body": "Fiz um PIX de R$ 450 ontem às 14h, saiu da minha conta mas o destinatário diz que não recebeu.", "category": "Payments", "priority": "P2" },
+  { "subject": "Maquininha recusando cartão", "body": "Desde hoje cedo a maquininha recusa todos os cartões de crédito, estou perdendo vendas.", "category": "Payments", "priority": "P2" },
+  { "subject": "Sistema fora do ar", "body": "O painel e a API estão fora do ar, nenhum cliente consegue pagar no checkout da minha loja.", "category": "Payments", "priority": "P1" },
+  { "subject": "Boleto pago não baixou", "body": "Paguei o boleto há 3 dias e continua aparecendo como pendente.", "category": "Payments", "priority": "P3" },
+  { "subject": "Cobrança duplicada", "body": "Fui cobrado duas vezes da mensalidade de junho. Quero o reembolso.", "category": "Billing", "priority": "P3" },
+  { "subject": "Tarifa aumentou", "body": "Por que a tarifa do plano Basic aumentou de 49 para 59 reais?", "category": "Billing", "priority": "P4" },
+  { "subject": "Não consigo entrar", "body": "Esqueci minha senha e o e-mail de recuperação não chega.", "category": "AccountAccess", "priority": "P2" },
+  { "subject": "Código 2FA", "body": "Troquei de celular e agora não recebo o código de verificação para acessar a conta.", "category": "AccountAccess", "priority": "P2" },
+  { "subject": "Relatório com valores errados", "body": "A exportação do relatório de vendas em CSV mostra totais diferentes do painel.", "category": "Bug", "priority": "P3" },
+  { "subject": "App travando", "body": "O aplicativo trava ao abrir a tela de extrato no Android 14.", "category": "Bug", "priority": "P3" },
+  { "subject": "Sugestão", "body": "Seria ótimo poder agendar cobranças recorrentes direto pelo painel.", "category": "FeatureRequest", "priority": "P4" },
+  { "subject": "Exportar para Excel", "body": "Gostaria de exportar o extrato em formato Excel.", "category": "FeatureRequest", "priority": "P4" },
+  { "subject": "Compra que não fiz", "body": "Apareceu uma compra de R$ 2.300 numa loja online que eu não reconheço. Acho que meu cartão foi clonado.", "category": "Fraud", "priority": "P2" },
+  { "subject": "Caí num golpe", "body": "Um falso atendente pediu para eu fazer um PIX de teste e levaram R$ 1.000.", "category": "Fraud", "priority": "P2" },
+  { "subject": "Conta invadida", "body": "Minha conta foi invadida, alteraram meu e-mail e fizeram transferências.", "category": "Fraud", "priority": "P1" },
+  { "subject": "Dúvida sobre prazo", "body": "Qual o prazo para o dinheiro das vendas no cartão de crédito cair na minha conta?", "category": "Payments", "priority": "P4" },
+  { "subject": "Nota fiscal", "body": "Preciso da nota fiscal das mensalidades de 2026 para a contabilidade.", "category": "Billing", "priority": "P4" },
+  { "subject": "Parceria", "body": "Somos uma agência de marketing e queremos propor uma parceria comercial.", "category": "Other", "priority": "P4" }
+]

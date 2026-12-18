@@ -1,0 +1,10 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/TicketTriage.Api/TicketTriage.Api.csproj" />
+    <Project Path="src/TicketTriage.Core/TicketTriage.Core.csproj" />
+    <Project Path="src/TicketTriage.Evals/TicketTriage.Evals.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/TicketTriage.Tests/TicketTriage.Tests.csproj" />
+  </Folder>
+</Solution>
